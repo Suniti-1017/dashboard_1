@@ -1,0 +1,7 @@
+node_modules
+.env
+dist
+client/public/web-ifc.wasm
+server/storage/*
+!server/storage/.gitkeep
+backups
